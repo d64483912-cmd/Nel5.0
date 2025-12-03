@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import './index.css';
 import { SplashScreen } from './components/views/SplashScreen';
 import { WelcomeScreen } from './components/views/WelcomeScreen';
 import { ChatInterface } from './components/views/ChatInterface';
