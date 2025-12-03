@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nelson-GPT",
+  "description": "Pediatric Knowledge Assistant inspired by Nelson Textbook of Pediatrics.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
